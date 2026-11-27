@@ -66,7 +66,7 @@ AWS Solutions Architect Associate graduation project (Project 3).
 
 ![DynamoDB items](screenshots/DynamoDB_items.png)
 
-**DynamoDB items**
+**Cognito user pool**
 
 ![Cognito user pool](screenshots/Cognito_user_pool.png)
 
