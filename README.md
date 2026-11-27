@@ -2,12 +2,12 @@
 
 AWS Solutions Architect Associate graduation project (Project 3).
 
-**Live demo:** [PASTE YOUR CLOUDFRONT URL, e.g. https://dxxxxxxxx.cloudfront.net](https://dxxxxxxxx.cloudfront.net)
-**Demo login:** email `[DEMO EMAIL]` / password `[DEMO PASSWORD]` (throwaway test account)
+**Live demo:** https://drv7lonanfc18.cloudfront.net/
+**Demo login:** email you@example.com / password Project3Pass#2026
 
 ## Architecture
 
-![Architecture diagram](architecture.png)
+![Architecture diagram](architecture.drawio.png)
 
 ## How it works
 
@@ -58,14 +58,23 @@ AWS Solutions Architect Associate graduation project (Project 3).
 
 ![Trace map](screenshots/trace-map.png)
 
-[ADD MORE: the working web page, DynamoDB items, Cognito user pool, CloudFront distribution]
+**the working web page**
+
+![the working web page](screenshots/the_working_web_page.png)
+
+**DynamoDB items**
+
+![DynamoDB items](screenshots/DynamoDB_items.png)
+
+**DynamoDB items**
+
+![Cognito user pool](screenshots/Cognito_user_pool.png)
+
+
 
 ## Repository contents
 
 - `index.html`: the frontend
 - `lambda_function.py`: the Lambda handler
-- `architecture.drawio` and `architecture.png`: the diagram
+- `architecture.drawio` and `architecture.drawio.png`: the diagram
 
-## Estimated cost
-
-Within the AWS free tier at demo traffic. [ADD what the Billing page shows after a few days.]
